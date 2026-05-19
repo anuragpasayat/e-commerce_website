@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <!-- linking CSS file -->
+     <link rel="stylesheet" href="css-files/style1.css">
+     <!-- colour won't change kyunki CSS priority: Inline>internal>external -->
+</head>
+<style>
+    body{
+        background-repeat: no-repeat;
+        background: linear-gradient(90deg,rgba(21, 156, 209, 1) 0%, rgba(195, 85, 212, 1) 50%, rgba(247, 227, 40, 1) 100%)
+    }
+ </style>
+<body margin="0">
+    
+    <!--header-->
+    <div class="head">
+        <div style="display: flex; flex: 1; justify-content: left;" class="logo-container">
+            <!-- Inline CSS -->
+            <img src="images/logo-cropped.png" alt="logo" onclick="location.href='index.html'" style="width: 100px; height: auto; margin-left: 0%; cursor: pointer;">
+        </div>
+    
+        <div class="nav-container" >
+            <nav class="nav">
+                <button class="btn" onclick="location.href='My-Orders.html'">My Orders</button>
+                <button class="btn" onclick="location.href='/pages/Your-Account.html'">Your Account</button>
+                <button class="btn" onclick="location.href='/pages/Your-Profile.html'">Your Profile</button>
+                <button class="btn" onclick="location.href='/pages/Settings.html'">Settings</button>
+                <button class="btn" onclick="location.href='/pages/Help.html'">Help</button>
+                <button class="btn" onclick="location.href='/pages/Logout.html'">Logout</button>
+                <button class="btn" onclick="location.href='pages/Contact.html'">Contact us</button>
+            </nav>
+    
+        </div>
+    
+    </div>
+    <!-- Internal CSS (file ke andar)-->
+     
+    <!-- TIP! for gradient colour, cssgradient.io -->
+
+    <!-- Linking External CSS file [External CSS] -->
+    <!-- Head tag pe link karna padta hai -->
+
+</body>
+</html>
